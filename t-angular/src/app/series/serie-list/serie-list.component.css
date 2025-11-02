@@ -1,0 +1,23 @@
+/* src/app/series/series-list/series-list.component.css */
+.container {
+  max-width: 900px;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+.table th,
+.table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+p {
+  font-size: 1.1rem;
+}
