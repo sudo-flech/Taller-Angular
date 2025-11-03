@@ -10,6 +10,7 @@ import { SeriesService } from '../series.service';
 })
 export class SerieListComponent implements OnInit {
   series: Serie[] = []
+  selectedSerie: Serie | null = null;
   errorMessage = '';
 
   constructor(private seriesService: SeriesService) {}
@@ -34,5 +35,15 @@ export class SerieListComponent implements OnInit {
     if (!this.series || this.series.length === 0) return 0;
     const total = this.series.reduce((acc, serie) => acc + serie.seasons, 0);
     return total / this.series.length;
+  }
+
+  
+  selectSerie(serie: Serie): void {
+    this.selectedSerie = serie;
+  }
+
+  onImageError(event: Event): void {
+    (event.target as HTMLImageElement).src =
+      'https://via.placeholder.com/400x200?text=Image+not+available';
   }
 }

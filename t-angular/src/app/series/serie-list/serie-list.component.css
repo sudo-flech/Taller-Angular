@@ -1,22 +1,27 @@
+
+.header {
+  background-color: #409096;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  text-align: left;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+
 .container {
-  max-width: 900px;
+  max-width: 90%;
 }
 
-h2 {
+.table-hover tbody tr:hover {
+  background-color: #e2f3f5;
+  transition: background-color 0.2s;
+}
+
+.card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
   font-weight: 600;
-}
-
-.table th,
-.table td {
-  text-align: center;
-  vertical-align: middle;
-}
-
-.table {
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-p {
-  font-size: 1.1rem;
 }
